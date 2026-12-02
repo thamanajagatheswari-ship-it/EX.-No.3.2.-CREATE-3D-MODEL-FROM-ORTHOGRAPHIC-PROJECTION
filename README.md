@@ -10,38 +10,40 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1.open the app autodesk
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2.Then I opened a new file and I set the units as mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+3.First I made the bottom base plate. For that I draw the shape in top plane using line and arc command.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4.The two ends are round shape.After that I used extrude command and I gave the thickness for the base plate.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 213058" src="https://github.com/user-attachments/assets/e86d21e3-e177-4bc5-9430-b40a51decde5" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.Then I made the two holes in the base plate. For that I used circle command and I made two circles in the two round ends.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+8.Then I used extrude cut to make the holes.Next I made the curved top part in the middle. For that I draw an arc shape in the front plane and I extruded it. This part is like a half cylinder shape.
 
-7.	Use extrude option to convert 3D model from sketch
+9.Then I made the small hole on the top of the curved part. For that I used circle command and I used extrude cut to make the hole.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 213130" src="https://github.com/user-attachments/assets/38505e22-4005-4cfd-a90d-be70b56b2e5c" />
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 213211" src="https://github.com/user-attachments/assets/6ca2b429-dc87-4ff1-9395-3f96c0e6b477" />
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+9.After making all the parts, I checked the sizes are correct or not.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+10.Then I used union command to join all the parts as one model.
+
+11.Finally I changed the view to isometric view and I saved the file.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="968" height="538" alt="Screenshot 2026-12-02 205116" src="https://github.com/user-attachments/assets/e059fdae-7d1c-48e1-835b-3daecb54558d" />
+<img width="862" height="607" alt="Screenshot 2026-12-02 212938" src="https://github.com/user-attachments/assets/afcb4aa8-f82f-4ebb-ab62-bb9ddfb43078" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
